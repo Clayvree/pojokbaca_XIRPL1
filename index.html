@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perpustakaan Digital</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body{
+      margin:0;
+      font-family: 'Segoe UI', sans-serif;
+      background:#efe6dc;
+      color:#3a2615;
+    }
+    header{
+      background:linear-gradient(135deg,#5a3a22,#8b5e3c);
+      color:#fff;
+      padding:50px 24px;
+      text-align:center;
+    }
+    header h1{font-size:36px;margin:0}
+    header p{opacity:.9;max-width:700px;margin:12px auto}
+
+    .stats{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+      gap:16px;
+      padding:24px;
+      margin-top:-40px;
+    }
+    .stat{
+      background:#fffaf5;
+      border-radius:18px;
+      padding:20px;
+      text-align:center;
+      box-shadow:0 8px 20px rgba(0,0,0,.1)
+    }
+    .stat i{font-size:28px;color:#8b5e3c}
+    .stat h3{margin:10px 0 0}
+
+    .section{padding:32px 24px}
+    .section h2{margin-bottom:6px}
+    .section p{opacity:.8;margin-bottom:20px}
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+      gap:20px;
+    }
+    .card{
+      background:#fff;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 10px 24px rgba(0,0,0,.1);
+      display:flex;
+      flex-direction:column;
+    }
+    .cover{
+      height:160px;
+      background:linear-gradient(135deg,#7a4a2e,#c4a484);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:#fff;
+      font-size:48px;
+    }
+    .content{padding:16px;flex:1}
+    .badge{
+      display:inline-block;
+      background:#d7b899;
+      padding:4px 10px;
+      border-radius:12px;
+      font-size:12px;
+      margin-bottom:8px;
+    }
+    .title{font-weight:600}
+    .meta{font-size:13px;opacity:.8;margin-top:6px}
+
+    footer{
+      background:#5a3a22;
+      color:#fff;
+      padding:24px;
+      text-align:center;
+      margin-top:40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Perpustakaan Digital Sekolah</h1>
+  <p>Koleksi bacaan siswa · Fiksi & Non Fiksi · Tampilan modern bernuansa coklat</p>
+</header>
+
+<div class="stats">
+  <div class="stat"><i class="fa-solid fa-book"></i><h3>30 Buku</h3></div>
+  <div class="stat"><i class="fa-solid fa-users"></i><h3>30 Siswa</h3></div>
+  <div class="stat"><i class="fa-solid fa-layer-group"></i><h3>Fiksi & Non Fiksi</h3></div>
+  <div class="stat"><i class="fa-solid fa-school"></i><h3>Koleksi Sekolah</h3></div>
+</div>
+
+<div class="section">
+  <h2>Koleksi Buku</h2>
+  <p>Setiap buku ditampilkan dengan visual simbolik sesuai jenis bacaan, bukan gambar acak.</p>
+
+  <div class="grid">
+
+<!-- 1 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-dharmachakra"></i></div><div class="content"><span class="badge">Non Fiksi</span><div class="title">Nichiren</div><div class="meta">Daisaku Ikeda<br>Pemilik: Nelson Francis Tan</div></div></div>
+
+<!-- 2 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-scroll"></i></div><div class="content"><span class="badge">Fiksi</span><div class="title">Abu Nawas</div><div class="meta">Anonim Arab<br>Pemilik: Alika Syakina</div></div></div>
+
+<!-- 3 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-quran"></i></div><div class="content"><span class="badge">Non Fiksi</span><div class="title">Kisah 25 Nabi</div><div class="meta">Tim Ulama<br>Pemilik: Fakhri Riyadi</div></div></div>
+
+<!-- 4 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-feather"></i></div><div class="content"><span class="badge">Fiksi</span><div class="title">eccedentesiast</div><div class="meta">Anonim Modern<br>Pemilik: Difanny Puri Andela</div></div></div>
+
+<!-- 5 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-brain"></i></div><div class="content"><span class="badge">Non Fiksi</span><div class="title">Filosofi Teras</div><div class="meta">Henry Manampiring<br>Pemilik: Nasywa Athifa Hakim</div></div></div>
+
+<!-- 6 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-utensils"></i></div><div class="content"><span class="badge">Non Fiksi</span><div class="title">Aneka Resep Makanan Lengkap</div><div class="meta">Tim Kuliner<br>Pemilik: Muhammad Yaasiin</div></div></div>
+
+<!-- 7 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-dragon"></i></div><div class="content"><span class="badge">Fiksi</span><div class="title">Record of Ragnarok</div><div class="meta">Shinya Umemura<br>Pemilik: M. Azizi Estuary A</div></div></div>
+
+<!-- 8 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-mountain"></i></div><div class="content"><span class="badge">Fiksi</span><div class="title">3726 mdpl</div><div class="meta">Husein Ja'far<br>Pemilik: Miftakhul Khoiriyah</div></div></div>
+
+<!-- 9 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-chart-line"></i></div><div class="content"><span class="badge">Non Fiksi</span><div class="title">The Intelligent Investor</div><div class="meta">Benjamin Graham<br>Pemilik: Mifzahadi</div></div></div>
+
+<!-- 10 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-pen-nib"></i></div><div class="content"><span class="badge">Non Fiksi</span><div class="title">Jejak Sajak Pelita Umat</div><div class="meta">Tim Sastra Islami<br>Pemilik: Farel Suhail Ramadhan</div></div></div>
+
+<!-- 11 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-fire"></i></div><div class="content"><span class="badge">Non Fiksi</span><div class="title">Indahnya Surga, Pahitnya Siksa Neraka</div><div class="meta">Ustadz Populer<br>Pemilik: Kharisma Putri Wulandari</div></div></div>
+
+<!-- 12 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-cloud"></i></div><div class="content"><span class="badge">Non Fiksi</span><div class="title">Manusia dan Langit Archive</div><div class="meta">Penulis Sains<br>Pemilik: Rizqi Al Hafidz</div></div></div>
+
+<!-- 13 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-globe"></i></div><div class="content"><span class="badge">Non Fiksi</span><div class="title">Prestasi Sang Juara Atlas Indonesia & Dunia II</div><div class="meta">Tim Atlas<br>Pemilik: IFTIA II</div></div></div>
+
+<!-- 14 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-heart"></i></div><div class="content"><span class="badge">Fiksi</span><div class="title">Gue Jomblo Mas Buloh</div><div class="meta">Penulis Lokal<br>Pemilik: Indah</div></div></div>
+
+<!-- 15 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-language"></i></div><div class="content"><span class="badge">Non Fiksi</span><div class="title">Kamus Lengkap Indonesia – Inggris</div><div class="meta">Tim Linguistik<br>Pemilik: Mahadir</div></div></div>
+
+<!-- 16 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-dragon"></i></div><div class="content"><span class="badge">Fiksi</span><div class="title">Naruto</div><div class="meta">Masashi Kishimoto<br>Pemilik: Andira</div></div></div>
+
+<!-- 17 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-sun"></i></div><div class="content"><span class="badge">Non Fiksi</span><div class="title">Aurora</div><div class="meta">Penulis Motivasi<br>Pemilik: Qika Putri Fortuna</div></div></div>
+
+<!-- 18 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-crown"></i></div><div class="content"><span class="badge">Non Fiksi</span><div class="title">Raja Ali Haji</div><div class="meta">Sejarawan Melayu<br>Pemilik: Dyala Purwaningsih</div></div></div>
+
+<!-- 19 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-flag"></i></div><div class="content"><span class="badge">Non Fiksi</span><div class="title">Pancasila</div><div class="meta">BPIP<br>Pemilik: Efa Putri Febiola</div></div></div>
+
+<!-- 20 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-music"></i></div><div class="content"><span class="badge">Non Fiksi</span><div class="title">Teknik Praktis Mengiringi Lagu & Melodi</div><div class="meta">Praktisi Musik<br>Pemilik: Jonathan Hardy Theo</div></div></div>
+
+<!-- 21 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-book-quran"></i></div><div class="content"><span class="badge">Non Fiksi</span><div class="title">Ringkasan Ihya Ulumuddin</div><div class="meta">Imam Al-Ghazali<br>Pemilik: Daffa Muhammad Albani</div></div></div>
+
+<!-- 22 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-map"></i></div><div class="content"><span class="badge">Non Fiksi</span><div class="title">Atlas</div><div class="meta">Tim Geografi<br>Pemilik: Haura Intan</div></div></div>
+
+<!-- 23 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-lightbulb"></i></div><div class="content"><span class="badge">Non Fiksi</span><div class="title">Buku Pintar</div><div class="meta">Tim Edukasi<br>Pemilik: Murni Keyzia</div></div></div>
+
+<!-- 24 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-spell-check"></i></div><div class="content"><span class="badge">Non Fiksi</span><div class="title">Kamus Al-Mufradat</div><div class="meta">Ulama Arab<br>Pemilik: Pangeran Quraisy Sentika</div></div></div>
+
+<!-- 25 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-network-wired"></i></div><div class="content"><span class="badge">Non Fiksi</span><div class="title">Jaringan Komputer</div><div class="meta">Dosen IT<br>Pemilik: Siti Anisah</div></div></div>
+
+<!-- 26 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-hands-praying"></i></div><div class="content"><span class="badge">Non Fiksi</span><div class="title">Hisnul Muslim</div><div class="meta">Sa'id bin Ali Al-Qahthani<br>Pemilik: Godwin</div></div></div>
+
+<!-- 27 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-book-open"></i></div><div class="content"><span class="badge">Non Fiksi</span><div class="title">Al-Qur'an Abad 21: Tafsir Kontekstual</div><div class="meta">Cendekiawan Muslim<br>Pemilik: Yasmin</div></div></div>
+
+<!-- 28 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-shoe-prints"></i></div><div class="content"><span class="badge">Fiksi</span><div class="title">Putri Cinderella</div><div class="meta">Brothers Grimm<br>Pemilik: Bening Putri</div></div></div>
+
+<!-- 29 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-people-roof"></i></div><div class="content"><span class="badge">Fiksi</span><div class="title">Cerita Rakyat</div><div class="meta">Nusantara<br>Pemilik: Aura Saskia Intan Zahara</div></div></div>
+
+<!-- 30 -->
+<div class="card"><div class="cover"><i class="fa-solid fa-quran"></i></div><div class="content"><span class="badge">Non Fiksi</span><div class="title">Al Manar</div><div class="meta">Muhammad Abduh<br>Pemilik: M Hisyam Nabil</div></div></div>
+
+</div>
+</div>
+
+<footer>
+  © 2025 Perpustakaan Digital Sekolah · UI Konsep Modern Coklat
+</footer>
+
+</body>
+</html>
